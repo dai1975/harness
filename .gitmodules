@@ -1,0 +1,8 @@
+[submodule "daik"]
+	path = daik
+	url = https://github.com/dai1975/daik
+	branch = main
+[submodule "workspaces/daik"]
+	path = worktree-base/daik
+	url = git@github.com:dai1975/daik
+	branch = main
